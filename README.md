@@ -21,7 +21,7 @@ Owner 签名 UserOp
 | **快速了解** | [ERC-4337介绍](./ERC-4337介绍.md) → [核心概念](./核心概念.md) |
 | **部署运维** | [总览与部署](./总览与部署.md) → [开发链9688](./开发链9688.md) → [Skandha说明](./Skandha说明.md) |
 | **深入原理** | [智能账户详解](./智能账户详解.md) → [EntryPoint详解](./EntryPoint详解.md) → [Bundler说明](./Bundler说明.md) |
-| **免 Gas / 产品** | [支付-paymaster](./支付-paymaster.md) → [paymaster部署](./paymaster部署.md) → [BDEX无Gas交易](./BDEX无Gas交易.md) |
+| **免 Gas / 产品** | [支付-paymaster](./支付-paymaster.md) → [paymaster部署](./paymaster部署.md) → [多项目Paymaster接入](./多项目Paymaster接入.md) → [BDEX无Gas交易](./BDEX无Gas交易.md) |
 
 ---
 
@@ -57,6 +57,7 @@ Owner 签名 UserOp
 |------|------|
 | [支付-paymaster.md](./支付-paymaster.md) | 谁付 gas、有无 Paymaster 时的支付路径 |
 | [paymaster部署.md](./paymaster部署.md) | Paymaster 选型、部署与上线注意点 |
+| [多项目Paymaster接入.md](./多项目Paymaster接入.md) | 项目 A/B 各自部署 Paymaster 并接入链上 4337 |
 | [BDEX无Gas交易.md](./BDEX无Gas交易.md) | 用户不持有 BOT 仍可通过 BDEX 完成 Swap |
 
 ---
